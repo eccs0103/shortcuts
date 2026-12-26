@@ -5,6 +5,7 @@
 		"types": [ ]
 	},
 	"include": [
+		"environment/models/**/*.ts",
 		"models/**/*.ts"
 	]
 }
